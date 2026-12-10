@@ -1,0 +1,49 @@
+# Configuración del proyecto: rutas y parámetros.
+# Así no hay valores escritos "a mano" dentro del código.
+
+paths:
+  raw: data/raw
+  clean: data/clean
+  figures: figures
+
+files:
+  demo: df_final_demo.txt
+  experiment: df_final_experiment_clients.txt
+  web_parts:
+    - df_final_web_data_pt_1.txt
+    - df_final_web_data_pt_2.txt
+
+# Orden de los pasos del proceso online
+step_order:
+  start: 0
+  step_1: 1
+  step_2: 2
+  step_3: 3
+  confirm: 4
+
+# Nombres nuevos para las columnas del dataset de clientes
+demo_rename:
+  clnt_tenure_yr: tenure_years
+  clnt_tenure_mnth: tenure_months
+  clnt_age: age
+  gendr: gender
+  num_accts: num_accounts
+  bal: balance
+  calls_6_mnth: calls_6m
+  logons_6_mnth: logons_6m
+
+# Grupos para la demografía
+age_bins: [0, 30, 40, 50, 60, 70, 120]
+age_labels: ["<30", "30-39", "40-49", "50-59", "60-69", "70+"]
+tenure_bins: [0, 5, 10, 15, 20, 100]
+tenure_labels: ["<5", "5-9", "10-14", "15-19", "20+"]
+
+# Estadística
+alpha: 0.05                 # nivel de significación
+completion_threshold: 0.05  # mejora mínima que pide Vanguard (5 puntos porcentuales)
+
+# Colores de los gráficos (validados para daltonismo)
+colors:
+  Control: "#E8833A"
+  Test: "#2563EB"
+  single: "#2563EB"

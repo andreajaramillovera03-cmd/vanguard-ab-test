@@ -1,0 +1,11 @@
+process_step,variation,pct_clients
+start,Control,99.43
+step_1,Control,85.64
+step_2,Control,79.25
+step_3,Control,74.04
+confirm,Control,65.59
+start,Test,98.93
+step_1,Test,89.98
+step_2,Test,82.53
+step_3,Test,77.43
+confirm,Test,69.29

@@ -1,0 +1,10 @@
+# Datos originales (pesan mucho; se descargan con los enlaces del README)
+data/raw/*.txt
+
+# Python / Jupyter
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.venv/
+.env
+.DS_Store
